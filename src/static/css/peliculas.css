@@ -668,10 +668,12 @@ body {
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
 
-/* Hidden at once when the reveal starts; only the way back fades. */
+/* Hidden at once when the reveal starts; only the way back fades. Hidden
+   for clicks and keys too: a vote mid-reveal would redraw the card. */
 .movies-revealing .movies-card-body,
 .movies-revealing .movies-card-foot {
   opacity: 0;
+  visibility: hidden;
   transform: translateY(6px);
   transition: none;
 }

@@ -915,13 +915,13 @@
 
     // The foot (links, what they open, your buttons) sits under the text on
     // wide screens and spans the whole card, under the poster, on phones.
-    // The pick card has the same links, without your buttons.
+    // The pick card carries them too, so you can answer it right there.
     const foot = el("div", { className: "movies-card-foot" }, [
       lookUpRow(scope, { synopsis: overview, comments, commentsLabel, where }),
       overview,
       comments,
       where,
-      pick ? null : myButtons(movie),
+      myButtons(movie),
     ]);
 
     return el("article", { className: pick ? "movies-card movies-card-pick" : "movies-card" }, [
